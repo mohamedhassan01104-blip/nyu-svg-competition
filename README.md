@@ -1,0 +1,1 @@
+# nyu-svg-competition
